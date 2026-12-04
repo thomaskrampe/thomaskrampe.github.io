@@ -50,6 +50,7 @@ Messen Sie dann an der Stelle, an der die Kosten entstehen. Brauchbar sind drei 
 Einmal pro Woche braucht es dafür nur eine Frage: „Wie viele Stunden haben Sie diese Woche damit verbracht, Ergebnisse von Kollegen zu klären oder nachzuarbeiten?“ Nach vier bis sechs Wochen haben Sie eine ungefähre eigene Größenordnung, die Sie nicht mehr aus US-Studien ableiten müssen. Multiplizieren Sie die Stunden mit einem internen Stundensatz, und die Kosten stehen erstmals in Euro auf dem Tisch. Als Beispiel: Sind es in einem Team mit 20 Personen im Schnitt eine halbe Stunde pro Person und Woche, bei 60 Euro Stundensatz, sind das rund 600 Euro pro Woche. Die Stunden sind angenommen, die Rechnung ist es nicht.
 
 > Tipp: Starten Sie mit einem Team und einem Monat. Ziel ist keine genaue Zahl, sondern ein Beleg, dass das Thema Geld kostet. Das reicht, um die Diskussion von „gefühlt“ auf „gemessen“ zu bringen.
+{: .prompt-tip }
 
 Drittens braucht es eine Regel für den Absender. Führungskräfte sollten klare Leitplanken setzen und selbst vorleben, wie KI sinnvoll genutzt wird. Das heißt konkret: Wer ein Ergebnis weitergibt, hat es gelesen und verantwortet es, ganz gleich, wer es geschrieben hat. Ob KI beteiligt war, darf ruhig im Dokument stehen. Das ändert nichts an der Verantwortung, hilft dem Empfänger aber einzuschätzen, wie genau er prüfen muss.
 
