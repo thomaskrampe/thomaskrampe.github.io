@@ -60,7 +60,7 @@ Viertens lohnt sich ein Blick auf die Anwendungsfälle selbst. Ich vermute, dass
 
 Geben Sie Workslop immer ohne Umwege zurück. Ein Ergebnis, das ohne Inhalt weitergereicht wurde, geht mit einer konkreten Rückfrage an den Absender zurück, statt stillschweigend vom Empfänger repariert zu werden. Sonst bezahlt dauerhaft der Kollege, der am gründlichsten arbeitet.
 
-Wenn Sie wissen möchten, wie Sie die Rückläuferquote in Ihrer Microsoft-365-Umgebung sichtbar machen oder die Einführung von Copilot so aufsetzen, dass Anwendungsfälle und Qualitätsregeln von Anfang an feststehen, melden Sie sich gerne unverbindlich bei mir, zum Beispiel über [LinkedIn](https://www.linkedin.com/in/thomaskrampe). Ich freue mich auf Diskussionen. Die Quellen stehen unten zum Gegenlesen.
+Wenn Sie wissen möchten, wie Sie die Rückläuferquote in Ihrer Microsoft-365-Umgebung sichtbar machen oder die Einführung von Copilot so aufsetzen, dass Anwendungsfälle und Qualitätsregeln von Anfang an feststehen, melden Sie sich gerne unverbindlich bei mir, zum Beispiel über [LinkedIn](https://www.linkedin.com/in/thomaskrampe). Ich freue mich auf Diskussionen. Die Quellen habe ich zur Referenz unten aufgeführt.
 
 ## Quellen
 
